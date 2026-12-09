@@ -1,0 +1,35 @@
+{
+  "slug": "stock-sentinel",
+  "name": "Stock Sentinel",
+  "goal": "Estimate demand over supplier lead time and draft a replenishment list.",
+  "input": {
+    "lead_days": 5,
+    "items": [
+      [
+        "Citrus",
+        8,
+        3,
+        2
+      ],
+      [
+        "Ocean",
+        21,
+        2,
+        4
+      ]
+    ]
+  },
+  "alternative": {
+    "lead_days": 10
+  },
+  "tool": "Compute reorder quantities",
+  "sector": "Commerce",
+  "columns": {
+    "items": [
+      "Item",
+      "On hand",
+      "Daily use",
+      "Buffer"
+    ]
+  }
+}
